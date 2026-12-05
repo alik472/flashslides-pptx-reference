@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlashSlides — Editable PPTX, YouTube-to-PPT &amp; MCP Server Reference (2026)</title>
+<meta name="description" content="Open technical reference, editable PowerPoint (.pptx) templates, YouTube/Word/PDF-to-PPT workflows, REST API docs, and Streamable HTTP MCP server setup for FlashSlides.">
+<link rel="canonical" href="https://alik472.github.io/flashslides-pptx-reference/">
+<style>
+  :root { --bg:#0b1020; --card:#131a2e; --border:#24304d; --text:#eef2ff; --muted:#9fb0d0; --accent:#fb923c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:40px 20px 72px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
+  .lead { color:var(--muted); font-size:1.03rem; margin:0 0 26px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:34px; }
+  .btn { display:inline-block; padding:10px 17px; border-radius:8px; text-decoration:none; font-weight:600; font-size:0.94rem; }
+  .btn-primary { background:var(--accent); color:#1a0d04; }
+  .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-bottom:34px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:19px; }
+  .card h2 { margin:0 0 8px; font-size:1.08rem; color:#fff; }
+  .card p { margin:0 0 12px; color:var(--muted); font-size:0.92rem; }
+  .card a { color:var(--accent); text-decoration:none; font-weight:600; font-size:0.9rem; }
+  pre { background:#070b15; border:1px solid var(--border); padding:15px; border-radius:10px; overflow-x:auto; font-size:0.85rem; color:#cbd5e1; }
+  footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:0.87rem; }
+  footer a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>FlashSlides — Editable PPTX, YouTube-to-PPT &amp; MCP Reference</h1>
+  <p class="lead">Convert YouTube videos, Word (.docx) reports, PDFs, or topic prompts into editable PowerPoint (.pptx) decks via web tools, REST API, or Streamable HTTP MCP (flashslides.com/mcp).</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://flashslides.com/youtube-to-ppt">YouTube to PPT Converter</a>
+    <a class="btn btn-secondary" href="https://flashslides.com/word-to-powerpoint">Word to PowerPoint</a>
+    <a class="btn btn-secondary" href="https://flashslides.com/ai-pitch-deck-generator">AI Pitch Deck Generator</a>
+    <a class="btn btn-secondary" href="https://flashslides.com/developers">REST API &amp; MCP Docs</a>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h2>YouTube &amp; Docs to PPTX</h2>
+      <p>Workflow guide for extracting YouTube transcripts, structuring Word/PDF reports, and exporting editable OOXML PowerPoint decks.</p>
+      <a href="https://github.com/alik472/flashslides-pptx-reference/blob/main/docs/youtube-and-docs-to-pptx-workflows.md">Read Workflow Guide &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>REST API &amp; Remote MCP</h2>
+      <p>Connect Claude Code, Claude Desktop, or Cursor to https://flashslides.com/mcp to generate and export .pptx files automatically.</p>
+      <a href="https://github.com/alik472/flashslides-pptx-reference/blob/main/docs/rest-api-and-mcp-server-guide.md">API &amp; MCP Setup &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>Editable PPTX Templates</h2>
+      <p>5 downloadable .pptx &amp; .pdf blueprints: Seed Pitch Deck, SaaS QBR, YouTube Lecture Notes, Product Launch GTM, and MCP Automation.</p>
+      <a href="https://github.com/alik472/flashslides-pptx-reference/tree/main/decks">Download PPTX Decks &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>Deck Blueprints</h2>
+      <p>Slide-by-slide narrative outlines and ready-to-use prompts for startup pitches, quarterly reviews, and technical talks.</p>
+      <a href="https://github.com/alik472/flashslides-pptx-reference/blob/main/docs/presentation-templates-and-deck-blueprints.md">View Blueprints &rarr;</a>
+    </div>
+  </div>
+  <h2>Claude Code MCP Quickstart</h2>
+  <pre>claude mcp add --transport http flashslides https://flashslides.com/mcp \
+  --header "Authorization: Bearer fs_live_your_key_here"</pre>
+  <footer>Maintained by <a href="https://flashslides.com/">FlashSlides</a> · <a href="https://flashslides.com/youtube-to-ppt">YouTube to PPT</a> · <a href="https://flashslides.com/word-to-powerpoint">Word to PowerPoint</a> · <a href="https://flashslides.com/developers">Developers</a> · <a href="https://github.com/alik472/flashslides-pptx-reference">GitHub Repo</a></footer>
+</div>
+</body>
+</html>

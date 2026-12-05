@@ -1,0 +1,53 @@
+{
+  "product": "FlashSlides",
+  "website": "https://flashslides.com",
+  "developerDocs": "https://flashslides.com/developers",
+  "restBaseUrl": "https://flashslides.com/api/v1",
+  "mcpEndpoint": "https://flashslides.com/mcp",
+  "mcpTransport": "streamable-http",
+  "auth": {
+    "type": "bearer",
+    "keyPrefix": "fs_live_",
+    "header": "Authorization: Bearer fs_live_..."
+  },
+  "rateLimit": {
+    "requestsPerMinute": 60,
+    "scope": "shared across REST API and MCP"
+  },
+  "limits": {
+    "minSlides": 1,
+    "maxSlides": 50,
+    "defaultSlides": 5,
+    "maxTopicCharacters": 10000,
+    "maxExtractedCharacters": 50000,
+    "maxUploadMegabytes": 50,
+    "freeDailyAllowance": {
+      "generationsPerDay": 1,
+      "maxFreeSlides": 5
+    }
+  },
+  "exportFormats": ["pptx", "pdf", "docx"],
+  "webTools": [
+    { "name": "YouTube to PPT Converter", "url": "https://flashslides.com/youtube-to-ppt" },
+    { "name": "Word to PowerPoint Converter", "url": "https://flashslides.com/word-to-powerpoint" },
+    { "name": "PDF to PPT Converter", "url": "https://flashslides.com/pdf-to-ppt" },
+    { "name": "AI Pitch Deck Generator", "url": "https://flashslides.com/ai-pitch-deck-generator" },
+    { "name": "YouTube Summarizer", "url": "https://flashslides.com/youtube-summarizer" },
+    { "name": "Presentation Ideas", "url": "https://flashslides.com/presentation-ideas" }
+  ],
+  "restEndpoints": [
+    { "method": "GET", "path": "/api/v1/me", "summary": "Account details, credit balance, and daily free allowance" },
+    { "method": "POST", "path": "/api/v1/presentations", "summary": "Start async presentation generation from topic or URL (YouTube/web)" },
+    { "method": "GET", "path": "/api/v1/presentations", "summary": "List owned presentations (paginated)" },
+    { "method": "GET", "path": "/api/v1/presentations/:slug", "summary": "Poll status and fetch full slide content" },
+    { "method": "GET", "path": "/api/v1/presentations/:slug/export/:format", "summary": "Download completed deck as pptx, pdf, or docx" },
+    { "method": "DELETE", "path": "/api/v1/presentations/:slug", "summary": "Permanently delete a presentation" }
+  ],
+  "mcpTools": [
+    "get_account",
+    "create_presentation",
+    "get_presentation",
+    "list_presentations",
+    "export_presentation"
+  ]
+}
